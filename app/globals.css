@@ -1,0 +1,4 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #0a0a0a; color: #ededed; }
+main { max-width: 640px; margin: 80px auto; padding: 0 24px; }
+h1 { font-size: 2rem; }
