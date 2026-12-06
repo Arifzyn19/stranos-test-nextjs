@@ -23,3 +23,5 @@ jobs:
       install_command: "npm ci"
       build_command: "npm run build"
       output_dir: ".next/standalone"
+      scripts_repo: "Arifzyn19/stranos-workflows"
+      scripts_ref: "v1"
