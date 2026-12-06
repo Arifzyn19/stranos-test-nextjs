@@ -1,0 +1,25 @@
+# Managed by Stranos. Edit lewat dashboard bila memungkinkan.
+name: Stranos
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+concurrency:
+  group: stranos-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  deploy:
+    uses: Arifzyn19/stranos-workflows/.github/workflows/build.yml@v1
+    with:
+      project_id: "01M9691ZFB1ACTTAHCWNBQJE59"
+      api_url: "https://dash.arifzyn.my.id"
+      framework: "nextjs"
+      node_version: "22"
+      package_manager: "npm"
+      target_arch: "amd64"
+      install_command: "npm ci"
+      build_command: "npm run build"
+      output_dir: ".next/standalone"
