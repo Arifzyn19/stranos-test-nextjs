@@ -4,7 +4,7 @@ export default function Home() {
   return (
     <main>
       <h1>{greeting}</h1>
-      <p>Deployed with Stranos.</p>
+      <p>Auto-deploy works. Updated from a new commit.</p>
     </main>
   );
 }
